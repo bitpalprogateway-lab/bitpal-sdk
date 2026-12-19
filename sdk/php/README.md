@@ -1,9 +1,8 @@
 # SDK بیت‌پل برای PHP
 
-PHP 8.1+ و افزونهٔ cURL. بعد از تعریف مخزن GitHub به‌عنوان منبع VCS در Composer، بستهٔ `bitpalprogateway-lab/bitpal-sdk` را نصب کنید. تا پیش از نخستین برچسب انتشار، از `dev-main` استفاده کنید.
+PHP 8.1+ و افزونهٔ cURL. بسته را مستقیم از [Packagist](https://packagist.org/packages/bitpalprogateway-lab/bitpal-sdk) نصب کنید. تا پیش از نخستین برچسب انتشار، از `dev-main` استفاده کنید.
 
 ```bash
-composer config repositories.bitpal-sdk vcs https://github.com/bitpalprogateway-lab/bitpal-sdk
 composer require bitpalprogateway-lab/bitpal-sdk:dev-main
 ```
 

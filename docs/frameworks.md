@@ -17,7 +17,17 @@
 | .NET 8 / ASP.NET Core | [SDK سمت سرور و برنامهٔ آزمون](../examples/dotnet/README.md) |
 | Flutter و Android/Kotlin | [نمونهٔ موبایل، بدون کلید API در اپ](../examples/mobile/README.md) |
 
-## نصب PHP از یک کپی محلی یا GitHub
+## نصب از Packagist
+
+از ریشهٔ پروژهٔ مصرف‌کننده اجرا کنید:
+
+~~~sh
+composer require bitpalprogateway-lab/bitpal-sdk:dev-main
+~~~
+
+[صفحهٔ پکیج](https://packagist.org/packages/bitpalprogateway-lab/bitpal-sdk). نیازی به تعریف مخزن اضافی نیست.
+
+## نصب بدون Packagist (محلی یا GitHub)
 
 اگر مخزن را از قبل کلون کرده‌اید، این دستورها را در **پروژهٔ مصرف‌کننده** اجرا کنید و اولین مسیر را با پوشهٔ کلون‌شدهٔ خودتان جایگزین کنید:
 
@@ -33,7 +43,7 @@ composer config repositories.bitpal vcs https://github.com/bitpalprogateway-lab/
 composer require bitpalprogateway-lab/bitpal-sdk:dev-main
 ~~~
 
-نسخهٔ dev-main در حال توسعه است؛ برای محیط عملیاتی فایل composer.lock پروژه را ثبت کنید تا همان نسخه نصب شود و ارتقا را جداگانه تست کنید. در این مرحله این پکیج در Packagist ثبت نشده است. همین موضوع برای npm، PyPI و crates.io هم صادق است.
+نسخهٔ dev-main در حال توسعه است؛ برای محیط عملیاتی فایل composer.lock پروژه را ثبت کنید تا همان نسخه نصب شود و ارتقا را جداگانه تست کنید. پکیج‌های npm، PyPI و crates.io در این مرحله منتشر نشده‌اند.
 
 ### نمونهٔ استفاده
 

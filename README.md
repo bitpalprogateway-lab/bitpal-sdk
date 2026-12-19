@@ -36,4 +36,12 @@
 | مثال‌های PHP، Laravel، Yii2، Node.js، TypeScript، Python، Go، Java، Rust، .NET، Flutter و Kotlin | [نمونه‌کدها و محیط شبیه‌سازی](examples/README.md) |
 | رفتار روش‌ها، کارمزد و شرایط | [راهنمای بیت‌پل](https://bitpal.pro/how-it-works) · [تعرفه‌ها](https://bitpal.pro/fees) |
 
-**وضعیت نمونه‌ها:** کلاینت‌ها و مثال‌ها در همین مخزن‌اند؛ در npm، Packagist، PyPI یا crates.io ثبت نشده‌اند. پیش از استفادهٔ عملی، اجرای نمونه‌ها را با Mock شروع کنید. برای پیگیری اتصال، [با پشتیبانی بیت‌پل تماس بگیرید](https://bitpal.pro/contact). رمز وب‌هوک، کلید، شماره کارت و متن پیامک را در Issue یا Log منتشر نکنید.
+## نصب SDK پی‌اچ‌پی
+
+پکیج PHP در [Packagist](https://packagist.org/packages/bitpalprogateway-lab/bitpal-sdk) در دسترس است و [راهنمای Laravel و Yii2](frameworks/php/README.md) را دارد. نسخهٔ فعلی شاخهٔ توسعه است:
+
+~~~sh
+composer require bitpalprogateway-lab/bitpal-sdk:dev-main
+~~~
+
+**وضعیت سایر نمونه‌ها:** در npm، PyPI یا crates.io پکیجی ثبت نشده است. پیش از استفادهٔ عملی، اجرای نمونه‌ها را با Mock شروع کنید. برای پیگیری اتصال، [با پشتیبانی بیت‌پل تماس بگیرید](https://bitpal.pro/contact). رمز وب‌هوک، کلید، شماره کارت و متن پیامک را در Issue یا Log منتشر نکنید.
