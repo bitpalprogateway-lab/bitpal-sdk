@@ -1,5 +1,7 @@
 # SDK بیت‌پل برای PHP
 
+> برای پروژهٔ جدید از [بستهٔ مستقل BitPal PHP](https://github.com/bitpalprogateway-lab/bitpal-php) استفاده کنید. این صفحه مرجع نسخهٔ قبلی در مخزن چندزبانه است.
+
 **پیش‌نیاز:** PHP 8.1 یا بالاتر، Composer 2 و افزونه‌های PHP `curl` و `json`. از ریشهٔ پروژه بسته را مستقیم از [Packagist](https://packagist.org/packages/bitpalprogateway-lab/bitpal-sdk) نصب کنید:
 
 ```bash

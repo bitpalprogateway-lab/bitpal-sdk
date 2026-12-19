@@ -38,12 +38,14 @@
 
 ## نصب SDK پی‌اچ‌پی
 
-پکیج PHP در [Packagist](https://packagist.org/packages/bitpalprogateway-lab/bitpal-sdk) در دسترس است و [راهنمای Laravel و Yii2](frameworks/php/README.md) را دارد.
+برای پروژه‌های جدید PHP، از [مخزن مستقل BitPal PHP](https://github.com/bitpalprogateway-lab/bitpal-php) و [بستهٔ آن در Packagist](https://packagist.org/packages/bitpalprogateway-lab/bitpal-php) استفاده کنید. این مخزن چندزبانه مرجع نمونه‌ها، payloadها و شبیه‌ساز باقی می‌ماند.
 
-**پیش‌نیاز نصب:** PHP 8.1 یا بالاتر، Composer 2 و افزونه‌های PHP `curl` و `json`. برای فراخوانی API واقعی، کلید پذیرنده را فقط در بک‌اند تنظیم کنید.
+**پیش‌نیاز نصب:** PHP 8.1 یا بالاتر، Composer 2 و افزونه‌های PHP `curl` و `json`.
 
 ~~~sh
-composer require bitpalprogateway-lab/bitpal-sdk:^0.1
+composer require bitpalprogateway-lab/bitpal-php:^1.0
 ~~~
+
+[راهنمای Laravel، Symfony و Yii2](https://github.com/bitpalprogateway-lab/bitpal-php/blob/main/docs/frameworks.md) · [پرداخت و استعلام](https://github.com/bitpalprogateway-lab/bitpal-php/blob/main/docs/payments.md) · [راهنمای وب‌هوک PHP](https://github.com/bitpalprogateway-lab/bitpal-php/blob/main/docs/webhooks.md)
 
 **وضعیت سایر نمونه‌ها:** در npm، PyPI یا crates.io پکیجی ثبت نشده است. پیش از استفادهٔ عملی، اجرای نمونه‌ها را با Mock شروع کنید. برای پیگیری اتصال، [با پشتیبانی بیت‌پل تماس بگیرید](https://bitpal.pro/contact). رمز وب‌هوک، کلید، شماره کارت و متن پیامک را در Issue یا Log منتشر نکنید.

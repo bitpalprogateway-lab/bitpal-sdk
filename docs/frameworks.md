@@ -6,7 +6,7 @@
 
 | محیط | هسته و نمونه |
 | --- | --- |
-| PHP 8.1+ | [پکیج Composer و آزمون PHP](../sdk/php/README.md) |
+| PHP 8.1+ | [پکیج مستقل BitPal PHP و راهنمای نصب](https://github.com/bitpalprogateway-lab/bitpal-php) |
 | Laravel و Yii2 | [راهنمای DI، تنظیمات و آداپتورها](../frameworks/php/README.md) |
 | Python | [کلاینت و آزمون‌های Python](../sdk/python/README.md) |
 | FastAPI و Django | [نمونهٔ سرویس سمت سرور](../frameworks/python/README.md) |
@@ -17,17 +17,17 @@
 | .NET 8 / ASP.NET Core | [SDK سمت سرور و برنامهٔ آزمون](../examples/dotnet/README.md) |
 | Flutter و Android/Kotlin | [نمونهٔ موبایل، بدون کلید API در اپ](../examples/mobile/README.md) |
 
-## نصب از Packagist
+## نصب PHP از Packagist
 
-پیش‌نیاز: PHP 8.1 یا بالاتر، Composer 2 و افزونه‌های PHP `curl` و `json`. از ریشهٔ پروژهٔ مصرف‌کننده اجرا کنید:
+برای پروژهٔ جدید، نسخهٔ مستقل PHP را نصب کنید. پیش‌نیاز: PHP 8.1 یا بالاتر، Composer 2 و افزونه‌های PHP `curl` و `json`.
 
 ~~~sh
-composer require bitpalprogateway-lab/bitpal-sdk:^0.1
+composer require bitpalprogateway-lab/bitpal-php:^1.0
 ~~~
 
-[صفحهٔ پکیج](https://packagist.org/packages/bitpalprogateway-lab/bitpal-sdk). نیازی به تعریف مخزن اضافی نیست.
+[صفحهٔ پکیج](https://packagist.org/packages/bitpalprogateway-lab/bitpal-php) · [اتصال Laravel، Symfony، Yii2 و PSR-18](https://github.com/bitpalprogateway-lab/bitpal-php/blob/main/docs/frameworks.md)
 
-## نصب بدون Packagist (محلی یا GitHub)
+## فقط برای توسعهٔ نسخهٔ قدیمی در همین هاب (محلی یا GitHub)
 
 اگر مخزن را از قبل کلون کرده‌اید، این دستورها را در **پروژهٔ مصرف‌کننده** اجرا کنید و اولین مسیر را با پوشهٔ کلون‌شدهٔ خودتان جایگزین کنید:
 
