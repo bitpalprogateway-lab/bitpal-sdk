@@ -1,5 +1,17 @@
 # نمونه‌های اتصال بیت‌پل
 
+## PHP: نصب بستهٔ رسمی با Composer
+
+برای PHP خام، Laravel، Symfony و Yii2 از **BitPal PHP SDK** استفاده کنید. پیش‌نیاز: PHP 8.1 یا بالاتر، Composer 2 و افزونه‌های `curl` و `json`.
+
+~~~bash
+composer require bitpalprogateway-lab/bitpal-php:^1.0
+~~~
+
+[Packagist](https://packagist.org/packages/bitpalprogateway-lab/bitpal-php) · [اتصال فریم‌ورک‌ها](https://github.com/bitpalprogateway-lab/bitpal-php/blob/main/docs/frameworks.md) · [ساخت و استعلام سه نوع پرداخت](https://github.com/bitpalprogateway-lab/bitpal-php/blob/main/docs/payments.md) · [اعتبارسنجی وب‌هوک](https://github.com/bitpalprogateway-lab/bitpal-php/blob/main/docs/webhooks.md)
+
+## نمونه‌های آفلاین (بدون نصب SDK)
+
 از این پوشه، در یک ترمینال `python3 mock.py` را اجرا کنید. در ترمینال دوم یکی از دستورهای زیر را اجرا کنید. نمونه‌ها ساخت فاکتور بانکی، صدور مستقیم تتر و صدور تتر از تومان را روی Mock محلی نشان می‌دهند. این محیط، سندباکس رسمی بیت‌پل یا آزمون پرداخت واقعی نیست.
 
 | زبان یا فریم‌ورک | اجرا یا کاربرد |

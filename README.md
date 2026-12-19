@@ -30,7 +30,8 @@
 
 | موضوع | راهنما |
 | --- | --- |
-| نصب با Composer و نمونه‌های فریم‌ورک | [Laravel، Yii2، FastAPI، Django، Express، Next.js و Axum](docs/frameworks.md) |
+| **SDK رسمی PHP** | [نصب با Composer برای PHP، Laravel، Symfony و Yii2](#نصب-sdk-پی‌اچ‌پی) |
+| نمونه‌های فریم‌ورک‌های دیگر | [FastAPI، Django، Express، Next.js و Axum](docs/frameworks.md) |
 | URL پایه، کلید API، استعلام و خطاها | [مرجع API پذیرنده](docs/api.md) · [نمونهٔ درخواست، پاسخ و وب‌هوک](docs/api-examples.md) |
 | سؤال‌های پذیرنده و لینک‌فروشی | [پرسش‌های متداول و رفع خطا](docs/merchant-faq.md) |
 | مثال‌های PHP، Laravel، Yii2، Node.js، TypeScript، Python، Go، Java، Rust، .NET، Flutter و Kotlin | [نمونه‌کدها و محیط شبیه‌سازی](examples/README.md) |
