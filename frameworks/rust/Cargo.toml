@@ -1,0 +1,9 @@
+[package]
+name = "bitpal-axum-example"
+version = "0.1.0"
+edition = "2021"
+publish = false
+[dependencies]
+axum = "0.8"
+bitpal-client = { path = "../../sdk/rust" }
+serde_json = "1"

@@ -7,7 +7,10 @@ from urllib.parse import unquote
 
 root = Path(__file__).resolve().parents[1]
 errors = []
-for document in (root / "README.md", *sorted((root / "docs").glob("*.md")), root / "examples" / "README.md"):
+documents = [root / "README.md", root / "examples" / "README.md"]
+for folder in ("docs", "sdk", "frameworks"):
+    documents.extend(sorted((root / folder).rglob("*.md")))
+for document in documents:
     if not document.is_file():
         errors.append(f"{document.name}: missing document")
         continue

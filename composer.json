@@ -1,0 +1,21 @@
+{
+  "name": "bitpalprogateway-lab/bitpal-sdk",
+  "description": "BitPal merchant API client for Tether and card-to-card payments",
+  "type": "library",
+  "homepage": "https://bitpal.pro/docs",
+  "require": {
+    "php": ">=8.1",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "suggest": {
+    "illuminate/http": "Laravel HTTP transport for the optional Laravel integration",
+    "yiisoft/yii2-httpclient": "Yii2 HTTP transport for the optional Yii2 integration"
+  },
+  "autoload": {
+    "psr-4": {
+      "BitPal\\Sdk\\": "sdk/php/src/",
+      "BitPal\\Framework\\": "frameworks/php/src/"
+    }
+  }
+}

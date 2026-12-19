@@ -1,0 +1,58 @@
+# SDK و اتصال به فریم‌ورک‌ها
+
+[صفحهٔ اصلی](../README.md) · [مرجع API](api.md) · [وب‌هوک و تأیید پرداخت](webhooks.md)
+
+کلاینت‌ها ساخت فاکتور تتر، ساخت تتر از تومان، ساخت فاکتور بانکی و استعلام تکی هر دو سرویس را از بک‌اند در اختیار شما می‌گذارند. اتصال فریم‌ورک برای تزریق کلاینت به کد فروشگاه است، نه یک مسیر عمومی که مبلغ را از مرورگر قبول کند. مبلغ، فروشگاه و شناسهٔ سفارش را از دادهٔ معتبر سمت سرور بخوانید.
+
+| محیط | هسته و نمونه |
+| --- | --- |
+| PHP 8.1+ | [پکیج Composer و آزمون PHP](../sdk/php/README.md) |
+| Laravel و Yii2 | [راهنمای DI، تنظیمات و آداپتورها](../frameworks/php/README.md) |
+| Python | [کلاینت و آزمون‌های Python](../sdk/python/README.md) |
+| FastAPI و Django | [نمونهٔ سرویس سمت سرور](../frameworks/python/README.md) |
+| Node.js | [کلاینت قابل نصب از سورس](../sdk/node/client.mjs) |
+| Express و Next.js | [گیرندهٔ وب‌هوک Express و اتصال Server-only برای Next.js](../frameworks/node/README.md) |
+| Rust و Axum | [کلاینت Rust](../sdk/rust/README.md) · [نمونهٔ Axum](../frameworks/rust/README.md) |
+| Go، Java و TypeScript | [نمونه‌های اجرا و تعریف نوع‌ها](../examples/README.md) |
+
+## نصب PHP از یک کپی محلی یا GitHub
+
+اگر مخزن را از قبل کلون کرده‌اید، این دستورها را در **پروژهٔ مصرف‌کننده** اجرا کنید و اولین مسیر را با پوشهٔ کلون‌شدهٔ خودتان جایگزین کنید:
+
+~~~sh
+composer config repositories.bitpal path /path/to/bitpal-sdk
+composer require bitpalprogateway-lab/bitpal-sdk:dev-main
+~~~
+
+بعد از قرار گرفتن فایل‌ها در شاخهٔ main روی GitHub، می‌توانید به‌جای آن از مخزن VCS نصب کنید:
+
+~~~sh
+composer config repositories.bitpal vcs https://github.com/bitpalprogateway-lab/bitpal-sdk
+composer require bitpalprogateway-lab/bitpal-sdk:dev-main
+~~~
+
+نسخهٔ dev-main در حال توسعه است؛ برای محیط عملیاتی فایل composer.lock پروژه را ثبت کنید تا همان نسخه نصب شود و ارتقا را جداگانه تست کنید. در این مرحله این پکیج در Packagist ثبت نشده است. همین موضوع برای npm، PyPI و crates.io هم صادق است.
+
+### نمونهٔ استفاده
+
+~~~php
+use BitPal\Sdk\Client;
+
+// این ورودی‌ها باید از سفارش احرازشده و ذخیره‌شدهٔ پروژه بیایند.
+$bitpal = new Client((string) getenv('BITPAL_API_KEY'));
+$result = $bitpal->createTetherFromToman([
+    'order_id' => $storedOrderId,
+    'amount_toman' => $storedAmountToman,
+    'network' => 'BEP20',
+]);
+~~~
+
+این نتیجه فقط ساخت فاکتور است. برای تحویل کالا یا ثبت مالی، مسیر [تأیید پرداخت](webhooks.md) را اجرا کنید. خطای شبکه را به‌عنوان ناموفق بودن قطعی پرداخت تفسیر نکنید و درخواست ساخت را کورکورانه تکرار نکنید.
+
+## چه چیزی اینجا آزموده شده؟
+
+- **Composer/PHP:** نصب در پروژهٔ خالی، autoload و پنج عملیات با پاسخ ساختگی. اجرای مستقل کل Laravel یا Yii2 به نصب وابستگی‌های فریم‌ورک خودتان نیاز دارد.
+- **Python:** آزمون کلاینت و سیم‌کشی FastAPI و Django با transport یا وابستگی ساختگی؛ سرور واقعی این دو فریم‌ورک اجرا نشده است.
+- **Node.js:** پنج مسیر و خطاهای کلاینت با fetch ساختگی؛ نمونه‌های Express و Next.js بررسی نحوی شده‌اند.
+- **Rust/Axum:** نمونه و آزمون mock موجود است. وضعیت ساخت را در محیط Rust خودتان با cargo test و cargo check تأیید کنید.
+- هیچ‌کدام از این آزمون‌ها به ساخت پرداخت واقعی روی بیت‌پل متکی نیستند.

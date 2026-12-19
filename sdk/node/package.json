@@ -1,0 +1,9 @@
+{
+  "name": "@bitpalprogateway-lab/bitpal-sdk",
+  "private": true,
+  "description": "BitPal merchant API client for Node.js, installed from source",
+  "type": "module",
+  "exports": "./client.mjs",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test client.test.mjs" }
+}
