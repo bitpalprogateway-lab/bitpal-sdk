@@ -14,6 +14,8 @@
 | Express و Next.js | [گیرندهٔ وب‌هوک Express و اتصال Server-only برای Next.js](../frameworks/node/README.md) |
 | Rust و Axum | [کلاینت Rust](../sdk/rust/README.md) · [نمونهٔ Axum](../frameworks/rust/README.md) |
 | Go، Java و TypeScript | [نمونه‌های اجرا و تعریف نوع‌ها](../examples/README.md) |
+| .NET 8 / ASP.NET Core | [SDK سمت سرور و برنامهٔ آزمون](../examples/dotnet/README.md) |
+| Flutter و Android/Kotlin | [نمونهٔ موبایل، بدون کلید API در اپ](../examples/mobile/README.md) |
 
 ## نصب PHP از یک کپی محلی یا GitHub
 

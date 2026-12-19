@@ -8,7 +8,7 @@ from urllib.parse import unquote
 root = Path(__file__).resolve().parents[1]
 errors = []
 documents = [root / "README.md", root / "examples" / "README.md"]
-for folder in ("docs", "sdk", "frameworks"):
+for folder in ("docs", "sdk", "frameworks", "sandbox", "examples"):
     documents.extend(sorted((root / folder).rglob("*.md")))
 for document in documents:
     if not document.is_file():

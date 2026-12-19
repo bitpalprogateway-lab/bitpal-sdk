@@ -1,6 +1,6 @@
 # مرجع API پذیرنده
 
-[صفحهٔ اصلی](../README.md) · [مرجع رسمی بیت‌پل](https://bitpal.pro/docs)
+[صفحهٔ اصلی](../README.md) · [مرجع رسمی بیت‌پل](https://bitpal.pro/docs) · [نمونهٔ درخواست و پاسخ](api-examples.md) · [تست محلی](../sandbox/README.md)
 
 URL پایه: `https://bitpal.pro/api/v1`. درخواست را از **سرور فروشگاه** بفرستید، نه از کد سمت مرورگر یا اپ مشتری.
 
