@@ -1,9 +1,9 @@
 # SDK بیت‌پل برای PHP
 
-PHP 8.1+ و افزونهٔ cURL. بسته را مستقیم از [Packagist](https://packagist.org/packages/bitpalprogateway-lab/bitpal-sdk) نصب کنید. تا پیش از نخستین برچسب انتشار، از `dev-main` استفاده کنید.
+**پیش‌نیاز:** PHP 8.1 یا بالاتر، Composer 2 و افزونه‌های PHP `curl` و `json`. از ریشهٔ پروژه بسته را مستقیم از [Packagist](https://packagist.org/packages/bitpalprogateway-lab/bitpal-sdk) نصب کنید:
 
 ```bash
-composer require bitpalprogateway-lab/bitpal-sdk:dev-main
+composer require bitpalprogateway-lab/bitpal-sdk:^0.1
 ```
 
 ```php

@@ -19,10 +19,10 @@
 
 ## نصب از Packagist
 
-از ریشهٔ پروژهٔ مصرف‌کننده اجرا کنید:
+پیش‌نیاز: PHP 8.1 یا بالاتر، Composer 2 و افزونه‌های PHP `curl` و `json`. از ریشهٔ پروژهٔ مصرف‌کننده اجرا کنید:
 
 ~~~sh
-composer require bitpalprogateway-lab/bitpal-sdk:dev-main
+composer require bitpalprogateway-lab/bitpal-sdk:^0.1
 ~~~
 
 [صفحهٔ پکیج](https://packagist.org/packages/bitpalprogateway-lab/bitpal-sdk). نیازی به تعریف مخزن اضافی نیست.
@@ -36,14 +36,14 @@ composer config repositories.bitpal path /path/to/bitpal-sdk
 composer require bitpalprogateway-lab/bitpal-sdk:dev-main
 ~~~
 
-بعد از قرار گرفتن فایل‌ها در شاخهٔ main روی GitHub، می‌توانید به‌جای آن از مخزن VCS نصب کنید:
+برای نصب نسخهٔ شماره‌دار مستقیم از GitHub، می‌توانید به‌جای آن از مخزن VCS استفاده کنید:
 
 ~~~sh
 composer config repositories.bitpal vcs https://github.com/bitpalprogateway-lab/bitpal-sdk
-composer require bitpalprogateway-lab/bitpal-sdk:dev-main
+composer require bitpalprogateway-lab/bitpal-sdk:^0.1
 ~~~
 
-نسخهٔ dev-main در حال توسعه است؛ برای محیط عملیاتی فایل composer.lock پروژه را ثبت کنید تا همان نسخه نصب شود و ارتقا را جداگانه تست کنید. پکیج‌های npm، PyPI و crates.io در این مرحله منتشر نشده‌اند.
+مسیر محلی بالا به شاخهٔ توسعه اشاره می‌کند؛ برای محیط عملیاتی فایل composer.lock پروژه را ثبت کنید تا همان نسخه نصب شود و ارتقا را جداگانه تست کنید. پکیج‌های npm، PyPI و crates.io در این مرحله منتشر نشده‌اند.
 
 ### نمونهٔ استفاده
 

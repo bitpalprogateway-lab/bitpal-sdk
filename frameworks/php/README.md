@@ -4,6 +4,8 @@
 
 ## Laravel
 
+آداپتور Laravel از HTTP Client خود فریم‌ورک (`Illuminate\Http\Client\Factory`) استفاده می‌کند.
+
 کلید را در بخش `bitpal` در فایل `config/services.php` با `['key' => env('BITPAL_API_KEY')]` تعریف کنید. در `register()` سرویس‌پراوایدر برنامه:
 
 ```php
@@ -27,7 +29,7 @@ $result = $bitpal->createTetherFromToman([
 
 ## Yii2
 
-در پروژهٔ Yii2 بستهٔ `yiisoft/yii2-httpclient` را هم نصب کنید. در bootstrap برنامهٔ خود، پس از بارگذاری Yii:
+در پروژهٔ Yii2، `composer require yiisoft/yii2-httpclient` را هم اجرا کنید. در bootstrap برنامهٔ خود، پس از بارگذاری Yii:
 
 ```php
 Yii::$container->setSingleton(\BitPal\Sdk\Client::class, static function () {
