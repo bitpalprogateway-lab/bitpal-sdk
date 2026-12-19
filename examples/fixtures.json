@@ -1,0 +1,34 @@
+[
+  {
+    "path": "payment/create",
+    "body": {
+      "amount": 100,
+      "currency": "USDT",
+      "network": "BEP20",
+      "language": "fa",
+      "order_id": "sdk-tether-example"
+    }
+  },
+  {
+    "path": "payment/create-from-toman",
+    "body": {
+      "amount_toman": 1250000,
+      "network": "BEP20",
+      "language": "fa",
+      "order_id": "sdk-toman-example"
+    }
+  },
+  {
+    "path": "card-to-card/invoices",
+    "body": {
+      "orderId": "sdk-card-example",
+      "deviceId": "0123456789abcdef0123456789abcdef",
+      "shopId": "shop_example",
+      "amountToman": 1250000,
+      "rail": "card",
+      "trackingMode": "coded",
+      "distribution": "same",
+      "expiresInMinutes": 30
+    }
+  }
+]
