@@ -35,6 +35,8 @@
 | **SDK رسمی Python** | [نصب با pip، FastAPI و Django](#نصب-sdk-برای-python) |
 | **SDK رسمی Rust** | [نصب با Cargo و Axum](#نصب-sdk-برای-rust) |
 | **SDK رسمی Go** | [نصب با Go Modules](#نصب-sdk-برای-go) |
+| **SDK رسمی .NET** | [نصب با NuGet برای C# و ASP.NET Core](#نصب-sdk-برای-net) |
+| **SDK رسمی Dart / Flutter** | [نصب با pub.dev برای checkout موبایل](#نصب-sdk-برای-dart-و-flutter) |
 | نمونه‌های فریم‌ورک‌های دیگر | [FastAPI، Django، Express، Next.js و Axum](docs/frameworks.md) |
 | URL پایه، کلید API، استعلام و خطاها | [مرجع API پذیرنده](docs/api.md) · [نمونهٔ درخواست، پاسخ و وب‌هوک](docs/api-examples.md) |
 | سؤال‌های پذیرنده و لینک‌فروشی | [پرسش‌های متداول و رفع خطا](docs/merchant-faq.md) |
@@ -108,15 +110,33 @@ go get github.com/bitpalprogateway-lab/bitpal-sdk/sdk/go@v1.0.0
 
 [راهنمای SDK و نمونهٔ net/http](sdk/go/README.md) · [pkg.go.dev](https://pkg.go.dev/github.com/bitpalprogateway-lab/bitpal-sdk/sdk/go@v1.0.0)
 
-## SDKهای آمادهٔ انتشار بعدی
+## نصب SDK برای .NET
 
-کد، راهنما و آزمون‌های این سه بسته در مخزن در دسترس‌اند؛ انتشار نهایی در رجیستری به تأیید حساب ناشر و مالکیت نیاز دارد. تا تکمیل انتشار، دستور نصب از رجیستری را به عنوان نصب معتبر ارائه نمی‌کنیم.
+بستهٔ رسمی [BitPal.Sdk در NuGet](https://www.nuget.org/packages/BitPal.Sdk/1.0.0) نسخهٔ **1.0.0** با مجوز MIT منتشر شده است. پیش‌نیاز: .NET 8 یا جدیدتر. کلاینت سمت سرور C# بدون وابستگی خارجی اجرایی، شامل سه روش ساخت فاکتور، استعلام، تطبیق دقیق سفارش و اعتبارسنجی وب‌هوک است.
 
-| زبان / محیط | پکیج | راهنما |
-| --- | --- | --- |
-| C# / ASP.NET Core | `BitPal.Sdk` (NuGet) | [SDK .NET](sdk/dotnet/README.md) |
-| Java / Kotlin | `pro.bitpal:bitpal-sdk` (Maven Central) | [Java و Kotlin](sdk/java/README.md) |
-| Dart / Flutter | `bitpal_checkout` (pub.dev) | [SDK امن Checkout](sdk/dart/README.md) |
+~~~sh
+dotnet add package BitPal.Sdk --version 1.0.0
+~~~
+
+[راهنمای SDK و نمونهٔ ASP.NET Core](sdk/dotnet/README.md) · [NuGet](https://www.nuget.org/packages/BitPal.Sdk/1.0.0)
+
+## نصب SDK برای Dart و Flutter
+
+بستهٔ [bitpal_checkout در pub.dev](https://pub.dev/packages/bitpal_checkout) نسخهٔ **1.0.0** با مجوز MIT منتشر شده است. پیش‌نیاز: Dart 3.3 یا بالاتر (در Flutter نسخه‌ای با همین Dart یا جدیدتر).
+
+~~~sh
+dart pub add bitpal_checkout
+# یا در پروژهٔ Flutter:
+flutter pub add bitpal_checkout
+~~~
+
+این کتابخانهٔ مخصوص checkout، لینک میزبانی‌شده را از بک‌اند احرازشدهٔ پذیرنده می‌گیرد و وضعیت سفارش را نمایش می‌دهد؛ مستقیماً با کلید پذیرنده به API مالی بیت‌پل متصل نمی‌شود.
+
+[راهنمای Dart و Flutter](sdk/dart/README.md) · [pub.dev](https://pub.dev/packages/bitpal_checkout)
+
+## SDK آمادهٔ انتشار بعدی
+
+کد و راهنمای [Java و Kotlin](sdk/java/README.md) برای Maven Central آماده است؛ انتشار نهایی `pro.bitpal:bitpal-sdk` منتظر تأیید مالکیت namespace است.
 
 برای اپ موبایل، ساخت فاکتور و تأیید پرداخت فقط در بک‌اند پذیرنده انجام می‌شود؛ کلید API و رمز وب‌هوک نباید داخل برنامه قرار بگیرند.
 

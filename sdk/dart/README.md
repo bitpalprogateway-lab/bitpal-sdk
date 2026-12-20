@@ -19,6 +19,8 @@ flutter pub add bitpal_checkout
 dart pub add bitpal_checkout
 ```
 
+[صفحهٔ بسته در pub.dev](https://pub.dev/packages/bitpal_checkout) · نسخهٔ 1.0.0 با مجوز MIT.
+
 این بسته در زمان اجرا وابستگی خارجی ندارد. برای باز کردن مرورگر سیستم در Flutter می‌توانید از [url_launcher](https://pub.dev/packages/url_launcher) استفاده کنید.
 
 ## سه مسیر پرداخت

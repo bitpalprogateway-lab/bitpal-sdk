@@ -10,7 +10,7 @@ composer require bitpalprogateway-lab/bitpal-php:^1.0
 
 [Packagist](https://packagist.org/packages/bitpalprogateway-lab/bitpal-php) · [اتصال فریم‌ورک‌ها](https://github.com/bitpalprogateway-lab/bitpal-php/blob/main/docs/frameworks.md) · [ساخت و استعلام سه نوع پرداخت](https://github.com/bitpalprogateway-lab/bitpal-php/blob/main/docs/payments.md) · [اعتبارسنجی وب‌هوک](https://github.com/bitpalprogateway-lab/bitpal-php/blob/main/docs/webhooks.md)
 
-## نصب SDKهای رسمی JavaScript، Python و Rust
+## نصب SDKهای رسمی چندزبانه
 
 | زبان | دستور نصب | راهنما |
 | --- | --- | --- |
@@ -18,6 +18,8 @@ composer require bitpalprogateway-lab/bitpal-php:^1.0
 | Python | `python -m pip install bitpal-sdk` | [PyPI](https://pypi.org/project/bitpal-sdk/) · [SDK](../sdk/python/README.md) · [FastAPI و Django](../frameworks/python/README.md) |
 | Rust | `cargo add bitpal-client` | [crates.io](https://crates.io/crates/bitpal-client) · [SDK](../sdk/rust/README.md) · [Axum](../frameworks/rust/README.md) |
 | Go | `go get github.com/bitpalprogateway-lab/bitpal-sdk/sdk/go@v1.0.0` | [pkg.go.dev](https://pkg.go.dev/github.com/bitpalprogateway-lab/bitpal-sdk/sdk/go@v1.0.0) · [SDK و net/http](../sdk/go/README.md) |
+| C# و ASP.NET Core | `dotnet add package BitPal.Sdk --version 1.0.0` | [NuGet](https://www.nuget.org/packages/BitPal.Sdk/1.0.0) · [SDK](../sdk/dotnet/README.md) |
+| Dart / Flutter | `dart pub add bitpal_checkout` یا `flutter pub add bitpal_checkout` | [pub.dev](https://pub.dev/packages/bitpal_checkout) · [checkout](../sdk/dart/README.md) |
 
 ## نمونه‌های آفلاین (بدون نصب SDK)
 
@@ -46,4 +48,4 @@ composer require bitpalprogateway-lab/bitpal-php:^1.0
 - [مرجع فریم‌ورک‌ها و Composer](../docs/frameworks.md): Laravel، Yii2، Python، Rust و یکپارچه‌سازی سمت سرور JavaScript.
 - [Mock کامل HTTP](../sandbox/README.md): صدور، استعلام و خروجی وب‌هوک بدون پول. با مثال‌های ثابت این پوشه فرق دارد.
 
-برای .NET، Flutter و Kotlin بررسی ایستا انجام شده؛ اجرای runtime در این انتشار تأیید نشده است.
+SDKهای اصلی .NET و Dart با دادهٔ ساختگی آزمون شده‌اند؛ اجرای کامل اپ Flutter و نمونهٔ Android/Kotlin در محیط واقعی تأیید نشده است.
