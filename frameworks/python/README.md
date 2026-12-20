@@ -1,6 +1,6 @@
 # FastAPI و Django
 
-این دو فایل نمونهٔ لایهٔ سرویس‌اند و مسیر عمومی ساخت فاکتور باز نمی‌کنند. از ریشهٔ مخزن `PYTHONPATH=sdk/python:frameworks/python` را تنظیم کنید.
+این دو فایل نمونهٔ لایهٔ سرویس‌اند و مسیر عمومی ساخت فاکتور باز نمی‌کنند. بستهٔ رسمی را با `python -m pip install bitpal-sdk` نصب کنید ([PyPI](https://pypi.org/project/bitpal-sdk/)). برای آزمون محلی سورس، از ریشهٔ مخزن `PYTHONPATH=sdk/python:frameworks/python` را تنظیم کنید.
 
 * FastAPI: `get_bitpal` را با `Depends(get_bitpal)` در مسیر احرازشده استفاده کنید؛ تابع مسیر از نوع همگام `def` باشد یا اجرای HTTP همگام را به threadpool بسپارید.
 * Django: در settings مقدار `BITPAL_API_KEY` را از محیط سرور بخوانید و از `get_bitpal()` در سرویس checkout استفاده کنید. اگر مسیر پرداخت با POST تعریف می‌کنید، کنترل دسترسی و CSRF برنامه را حفظ کنید.

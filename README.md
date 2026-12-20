@@ -31,6 +31,9 @@
 | موضوع | راهنما |
 | --- | --- |
 | **SDK رسمی PHP** | [نصب با Composer برای PHP، Laravel، Symfony و Yii2](#نصب-sdk-پی‌اچ‌پی) |
+| **SDK رسمی Node.js و TypeScript** | [نصب با npm](#نصب-sdk-برای-nodejs-و-typescript) |
+| **SDK رسمی Python** | [نصب با pip، FastAPI و Django](#نصب-sdk-برای-python) |
+| **SDK رسمی Rust** | [نصب با Cargo و Axum](#نصب-sdk-برای-rust) |
 | نمونه‌های فریم‌ورک‌های دیگر | [FastAPI، Django، Express، Next.js و Axum](docs/frameworks.md) |
 | URL پایه، کلید API، استعلام و خطاها | [مرجع API پذیرنده](docs/api.md) · [نمونهٔ درخواست، پاسخ و وب‌هوک](docs/api-examples.md) |
 | سؤال‌های پذیرنده و لینک‌فروشی | [پرسش‌های متداول و رفع خطا](docs/merchant-faq.md) |
@@ -57,9 +60,41 @@ composer require bitpalprogateway-lab/bitpal-php:^1.0
 npm install @dehnavi/bitpal-sdk
 ~~~
 
-## وضعیت انتشار سایر SDKها
+## نصب SDK برای Python
 
-- **Python (PyPI):** [bitpal-sdk نسخهٔ 1.0.0](https://pypi.org/project/bitpal-sdk/1.0.0/) با مجوز MIT منتشر شده است؛ نصب با `pip install bitpal-sdk`. [راهنما و نمونه‌های Python](sdk/python/README.md)
-- **Rust (crates.io):** [bitpal-client نسخهٔ 1.0.0](https://crates.io/crates/bitpal-client) با مجوز MIT منتشر شده است؛ نصب با `cargo add bitpal-client`. [راهنما و نمونه‌های Rust](sdk/rust/README.md)
+بستهٔ رسمی [bitpal-sdk در PyPI](https://pypi.org/project/bitpal-sdk/1.0.0/) نسخهٔ **1.0.0** با مجوز MIT منتشر شده است. پیش‌نیاز: Python 3.9 یا بالاتر و pip؛ بدون وابستگی اجرایی اضافه.
+
+~~~sh
+python -m pip install bitpal-sdk
+~~~
+
+~~~python
+from bitpal import BitPal, verify_webhook
+~~~
+
+ساخت فاکتور تتر، کارت‌به‌کارت و تومان‌به‌تتر، استعلام وضعیت و اعتبارسنجی امضای وب‌هوک و تطبیق مبلغ سفارش از طریق SDK امکان‌پذیر است.
+
+[راهنمای SDK پایتون و نمونه‌کد](sdk/python/README.md) · [اتصال FastAPI و Django](frameworks/python/README.md) · [PyPI](https://pypi.org/project/bitpal-sdk/)
+
+## نصب SDK برای Rust
+
+بستهٔ رسمی [bitpal-client در crates.io](https://crates.io/crates/bitpal-client) نسخهٔ **1.0.0** با مجوز MIT منتشر شده است. پیش‌نیاز: Rust و Cargo (ابزار پایدار فعلی، ویرایش بسته 2021).
+
+~~~sh
+cargo add bitpal-client
+~~~
+
+یا در `Cargo.toml`:
+
+~~~toml
+[dependencies]
+bitpal-client = "1.0.0"
+~~~
+
+کلاینت ناهمگام با ورودی‌های نوع‌دار برای سه مسیر پرداخت، دو استعلام وضعیت، اعتبارسنجی امضای وب‌هوک و تطبیق نتیجه با سفارش ذخیره‌شده ارائه شده است.
+
+[راهنمای SDK راست و نمونه‌کد](sdk/rust/README.md) · [نمونهٔ Axum](frameworks/rust/README.md) · [crates.io](https://crates.io/crates/bitpal-client)
+
+## آزمون و امنیت
 
 پیش از استفادهٔ عملی، اجرای نمونه‌ها را با Mock شروع کنید. برای پیگیری اتصال، [با پشتیبانی بیت‌پل تماس بگیرید](https://bitpal.pro/contact). رمز وب‌هوک، کلید، شماره کارت و متن پیامک را در Issue یا Log منتشر نکنید.

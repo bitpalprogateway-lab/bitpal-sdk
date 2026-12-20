@@ -10,6 +10,14 @@ composer require bitpalprogateway-lab/bitpal-php:^1.0
 
 [Packagist](https://packagist.org/packages/bitpalprogateway-lab/bitpal-php) · [اتصال فریم‌ورک‌ها](https://github.com/bitpalprogateway-lab/bitpal-php/blob/main/docs/frameworks.md) · [ساخت و استعلام سه نوع پرداخت](https://github.com/bitpalprogateway-lab/bitpal-php/blob/main/docs/payments.md) · [اعتبارسنجی وب‌هوک](https://github.com/bitpalprogateway-lab/bitpal-php/blob/main/docs/webhooks.md)
 
+## نصب SDKهای رسمی JavaScript، Python و Rust
+
+| زبان | دستور نصب | راهنما |
+| --- | --- | --- |
+| Node.js و TypeScript | `npm install @dehnavi/bitpal-sdk` | [npm](https://www.npmjs.com/package/@dehnavi/bitpal-sdk) |
+| Python | `python -m pip install bitpal-sdk` | [PyPI](https://pypi.org/project/bitpal-sdk/) · [SDK](../sdk/python/README.md) · [FastAPI و Django](../frameworks/python/README.md) |
+| Rust | `cargo add bitpal-client` | [crates.io](https://crates.io/crates/bitpal-client) · [SDK](../sdk/rust/README.md) · [Axum](../frameworks/rust/README.md) |
+
 ## نمونه‌های آفلاین (بدون نصب SDK)
 
 از این پوشه، در یک ترمینال `python3 mock.py` را اجرا کنید. در ترمینال دوم یکی از دستورهای زیر را اجرا کنید. نمونه‌ها ساخت فاکتور بانکی، صدور مستقیم تتر و صدور تتر از تومان را روی Mock محلی نشان می‌دهند. این محیط، سندباکس رسمی بیت‌پل یا آزمون پرداخت واقعی نیست.
@@ -19,7 +27,7 @@ composer require bitpalprogateway-lab/bitpal-php:^1.0
 | PHP 8+ (با cURL) | `php php.php` |
 | Laravel | [نمونهٔ HTTP Client](laravel.php) در بک‌اند فروشگاه؛ برای آزمون از `Http::fake()` استفاده کنید. |
 | Node.js 18+ | `node node.mjs` |
-| TypeScript | [تعریف نوع درخواست و پاسخ](types.ts) برای استفاده کنار نمونهٔ Node.js؛ بستهٔ منتشرشده نیست. |
+| TypeScript | [تعریف نوع درخواست و پاسخ](types.ts) برای استفاده کنار نمونهٔ خام Node.js؛ SDK رسمی از npm نصب می‌شود. |
 | Python 3 | `python3 python.py` |
 | Go | `go run go.go` |
 | Java 17+ | `java Example.java` (فقط Mock محلی) |

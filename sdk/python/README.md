@@ -1,6 +1,6 @@
 # Python
 
-نمونه از کتابخانهٔ استاندارد پایتون استفاده می‌کند. مسیر این پوشه را به `PYTHONPATH` اضافه کنید. کلید را فقط از محیط سرور بخوانید؛ مثلاً `BitPal(os.environ["BITPAL_API_KEY"])`.
+SDK رسمی از کتابخانهٔ استاندارد پایتون استفاده می‌کند؛ با `python -m pip install bitpal-sdk` از [PyPI](https://pypi.org/project/bitpal-sdk/) نصب می‌شود. برای آزمون مستقیم سورس، مسیر این پوشه را به `PYTHONPATH` اضافه کنید. کلید را فقط از محیط سرور بخوانید؛ مثلاً `BitPal(os.environ["BITPAL_API_KEY"])`.
 
 * `create_tether(body)`: ساخت فاکتور تتر با مبلغ USDT.
 * `create_tether_from_toman(body)`: ساخت فاکتور تتر با مبلغ صحیح تومان در `amount_toman`.
