@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>BitPal.Sdk</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>dehnavi</Authors>
+    <Description>Official server-side BitPal SDK for USDT, Toman-to-USDT and card-to-card merchant payments: invoice creation, status reconciliation and webhook verification.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <Copyright>Copyright (c) 2026 dehnavi</Copyright>
+    <PackageProjectUrl>https://bitpal.pro/docs</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/bitpalprogateway-lab/bitpal-sdk</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>bitpal;payment;payment-gateway;usdt;webhook;aspnetcore</PackageTags>
+    <Deterministic>true</Deterministic>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../README.md" Pack="true" PackagePath="/" />
+    <None Include="../LICENSE" Pack="true" PackagePath="/" />
+    <InternalsVisibleTo Include="BitPal.Sdk.Tests" />
+  </ItemGroup>
+</Project>
