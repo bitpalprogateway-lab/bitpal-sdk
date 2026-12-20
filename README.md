@@ -108,6 +108,18 @@ go get github.com/bitpalprogateway-lab/bitpal-sdk/sdk/go@v1.0.0
 
 [راهنمای SDK و نمونهٔ net/http](sdk/go/README.md) · [pkg.go.dev](https://pkg.go.dev/github.com/bitpalprogateway-lab/bitpal-sdk/sdk/go@v1.0.0)
 
+## SDKهای آمادهٔ انتشار بعدی
+
+کد، راهنما و آزمون‌های این سه بسته در مخزن در دسترس‌اند؛ انتشار نهایی در رجیستری به تأیید حساب ناشر و مالکیت نیاز دارد. تا تکمیل انتشار، دستور نصب از رجیستری را به عنوان نصب معتبر ارائه نمی‌کنیم.
+
+| زبان / محیط | پکیج | راهنما |
+| --- | --- | --- |
+| C# / ASP.NET Core | `BitPal.Sdk` (NuGet) | [SDK .NET](sdk/dotnet/README.md) |
+| Java / Kotlin | `pro.bitpal:bitpal-sdk` (Maven Central) | [Java و Kotlin](sdk/java/README.md) |
+| Dart / Flutter | `bitpal_checkout` (pub.dev) | [SDK امن Checkout](sdk/dart/README.md) |
+
+برای اپ موبایل، ساخت فاکتور و تأیید پرداخت فقط در بک‌اند پذیرنده انجام می‌شود؛ کلید API و رمز وب‌هوک نباید داخل برنامه قرار بگیرند.
+
 ## آزمون و امنیت
 
 پیش از استفادهٔ عملی، اجرای نمونه‌ها را با Mock شروع کنید. برای پیگیری اتصال، [با پشتیبانی بیت‌پل تماس بگیرید](https://bitpal.pro/contact). رمز وب‌هوک، کلید، شماره کارت و متن پیامک را در Issue یا Log منتشر نکنید.
