@@ -1,12 +1,14 @@
 name: Publish BitPal Rust to crates.io (first release)
 on:
   workflow_dispatch:
+  push:
+    tags: [rust-v1.0.0]
 permissions:
   contents: read
 concurrency: bitpal-rust-publication
 jobs:
   publish:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/tags/rust-v1.0.0'
     runs-on: ubuntu-latest
     environment: crates-io
     defaults:
@@ -15,6 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
       - run: rustup toolchain install stable --profile minimal
+      - run: python3 -c "import tomllib; p=tomllib.load(open('Cargo.toml','rb'))['package']; assert p['name']=='bitpal-client' and p['version']=='1.0.0' and p['license']=='MIT'"
       - run: cargo +stable test --all-targets
       - run: cargo +stable publish --dry-run --allow-dirty
       - name: Publish reviewed crate
