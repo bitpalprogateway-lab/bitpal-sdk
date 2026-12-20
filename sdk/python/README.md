@@ -13,7 +13,7 @@
 
 ## نصب
 
-در Python 3.9 یا جدیدتر، برای نصب از سورس مخزن: `python -m pip install ./sdk/python`. پس از انتشار در PyPI، دستور نصب `python -m pip install bitpal-sdk==1.0.0` است. نام import برابر `bitpal` است. بسته وابستگی اجرایی ندارد.
+در Python 3.9 یا جدیدتر، برای نصب از سورس مخزن: `python -m pip install ./sdk/python`. برای نصب از [PyPI](https://pypi.org/project/bitpal-sdk/)، دستور نصب `python -m pip install bitpal-sdk==1.0.0` است. نام import برابر `bitpal` است. بسته وابستگی اجرایی ندارد.
 
 ```python
 import os

@@ -59,7 +59,7 @@ npm install @dehnavi/bitpal-sdk
 
 ## وضعیت انتشار سایر SDKها
 
-- **Python (PyPI):** محیط انتشار آماده‌سازی شده؛ انتشار بسته در PyPI هنوز انجام نشده است. [راهنما و نمونه‌های Python](sdk/python/README.md)
+- **Python (PyPI):** [bitpal-sdk نسخهٔ 1.0.0](https://pypi.org/project/bitpal-sdk/1.0.0/) با مجوز MIT منتشر شده است؛ نصب با `pip install bitpal-sdk`. [راهنما و نمونه‌های Python](sdk/python/README.md)
 - **Rust (crates.io):** محیط انتشار آماده‌سازی شده؛ انتشار بسته در crates.io هنوز انجام نشده است. [راهنما و نمونه‌های Rust](sdk/rust/README.md)
 
 پیش از استفادهٔ عملی، اجرای نمونه‌ها را با Mock شروع کنید. برای پیگیری اتصال، [با پشتیبانی بیت‌پل تماس بگیرید](https://bitpal.pro/contact). رمز وب‌هوک، کلید، شماره کارت و متن پیامک را در Issue یا Log منتشر نکنید.
