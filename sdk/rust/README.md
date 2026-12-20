@@ -1,6 +1,6 @@
 # SDK بیت‌پل برای Rust
 
-این crate محلی، سه عملیات ایجاد پرداخت و دو استعلام تکی را دارد و روی crates.io منتشر نشده است. ورودی‌ها نوع‌دار و پاسخ‌ها JSON هستند.
+بستهٔ رسمی [bitpal-client](https://crates.io/crates/bitpal-client) نسخهٔ 1.0.0 با مجوز MIT منتشر شده و سه عملیات ایجاد پرداخت و دو استعلام تکی را دارد. ورودی‌ها نوع‌دار و پاسخ‌ها JSON هستند.
 
 کلید را در سرور نگه دارید. Client فقط به مبدأ ثابت HTTPS بیت‌پل درخواست می‌فرستد، Redirect را دنبال نمی‌کند و timeout دارد. خطای مبهم صدور را با ارسال مجدد خودکار دنبال نکنید. برای تطبیق USDT از محاسبه اعشاری دقیق استفاده کنید.
 
@@ -10,13 +10,18 @@
 
 ## نصب و نمونهٔ استفاده
 
-تا قبل از انتشار در crates.io از مسیر محلی استفاده کنید:
+نصب از crates.io در پروژهٔ Rust با Cargo و ویرایش 2021 یا بالاتر:
 
-~~~toml
-bitpal-client = { path = "/path/to/bitpal-sdk/sdk/rust" }
+~~~sh
+cargo add bitpal-client
 ~~~
 
-بعد از انتشار رسمی نسخهٔ 1.0.0: cargo add bitpal-client@1.0.0.
+یا در فایل `Cargo.toml`:
+
+~~~toml
+[dependencies]
+bitpal-client = "1.0.0"
+~~~
 
 ~~~rust
 use bitpal_client::{Client, Network, TomanQuote};
