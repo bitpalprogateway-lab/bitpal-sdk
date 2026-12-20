@@ -1,0 +1,34 @@
+# Only for subsequent releases after the first interactive pub.dev publication.
+# Configure tag pattern dart-pub-v{{version}} on the package Admin page before
+# pushing a release tag. The first release requires interactive dart pub publish.
+name: Publish BitPal Dart SDK to pub.dev
+on:
+  push:
+    tags: ['dart-pub-v[0-9]+.[0-9]+.[0-9]+']
+permissions:
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: pub.dev
+    permissions:
+      contents: read
+      id-token: write
+    defaults:
+      run:
+        working-directory: sdk/dart
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: dart-lang/setup-dart@cee4e449d4fea02e63936d7de06aebedcd436e91
+        with:
+          sdk: stable
+      - name: Confirm package metadata matches release tag
+        run: |
+          expected="dart-pub-v$(sed -n 's/^version: //p' pubspec.yaml)"
+          test "$GITHUB_REF_NAME" = "$expected"
+          grep -qx 'name: bitpal_checkout' pubspec.yaml
+      - run: dart pub get
+      - run: dart analyze --fatal-infos
+      - run: dart test
+      - run: dart pub publish --dry-run
+      - run: dart pub publish --force

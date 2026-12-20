@@ -1,0 +1,30 @@
+name: Validate BitPal Dart SDK
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - sdk/dart/**
+      - .github/workflows/validate-dart.yml
+  push:
+    branches: [main]
+    paths:
+      - sdk/dart/**
+      - .github/workflows/validate-dart.yml
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: sdk/dart
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: dart-lang/setup-dart@cee4e449d4fea02e63936d7de06aebedcd436e91
+        with:
+          sdk: stable
+      - run: dart pub get
+      - run: dart analyze --fatal-infos
+      - run: dart test
+      - run: dart run example/bitpal_checkout_example.dart
+      - run: dart pub publish --dry-run

@@ -1,0 +1,16 @@
+name: bitpal_checkout
+description: Safe hosted checkout integration for BitPal payments in Dart and Flutter, using the merchant's authenticated backend.
+version: 1.0.0
+homepage: https://bitpal.pro/
+repository: https://github.com/bitpalprogateway-lab/bitpal-sdk/tree/main/sdk/dart
+issue_tracker: https://github.com/bitpalprogateway-lab/bitpal-sdk/issues
+documentation: https://bitpal.pro/docs
+topics:
+  - payments
+  - checkout
+  - flutter
+  - usdt
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dev_dependencies:
+  test: ^1.25.0
