@@ -17,6 +17,7 @@ composer require bitpalprogateway-lab/bitpal-php:^1.0
 | Node.js و TypeScript | `npm install @dehnavi/bitpal-sdk` | [npm](https://www.npmjs.com/package/@dehnavi/bitpal-sdk) |
 | Python | `python -m pip install bitpal-sdk` | [PyPI](https://pypi.org/project/bitpal-sdk/) · [SDK](../sdk/python/README.md) · [FastAPI و Django](../frameworks/python/README.md) |
 | Rust | `cargo add bitpal-client` | [crates.io](https://crates.io/crates/bitpal-client) · [SDK](../sdk/rust/README.md) · [Axum](../frameworks/rust/README.md) |
+| Go | `go get github.com/bitpalprogateway-lab/bitpal-sdk/sdk/go@v1.0.0` | [pkg.go.dev](https://pkg.go.dev/github.com/bitpalprogateway-lab/bitpal-sdk/sdk/go@v1.0.0) · [SDK و net/http](../sdk/go/README.md) |
 
 ## نمونه‌های آفلاین (بدون نصب SDK)
 

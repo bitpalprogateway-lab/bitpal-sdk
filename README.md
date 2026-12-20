@@ -34,6 +34,7 @@
 | **SDK رسمی Node.js و TypeScript** | [نصب با npm](#نصب-sdk-برای-nodejs-و-typescript) |
 | **SDK رسمی Python** | [نصب با pip، FastAPI و Django](#نصب-sdk-برای-python) |
 | **SDK رسمی Rust** | [نصب با Cargo و Axum](#نصب-sdk-برای-rust) |
+| **SDK رسمی Go** | [نصب با Go Modules](#نصب-sdk-برای-go) |
 | نمونه‌های فریم‌ورک‌های دیگر | [FastAPI، Django، Express، Next.js و Axum](docs/frameworks.md) |
 | URL پایه، کلید API، استعلام و خطاها | [مرجع API پذیرنده](docs/api.md) · [نمونهٔ درخواست، پاسخ و وب‌هوک](docs/api-examples.md) |
 | سؤال‌های پذیرنده و لینک‌فروشی | [پرسش‌های متداول و رفع خطا](docs/merchant-faq.md) |
@@ -94,6 +95,18 @@ bitpal-client = "1.0.0"
 کلاینت ناهمگام با ورودی‌های نوع‌دار برای سه مسیر پرداخت، دو استعلام وضعیت، اعتبارسنجی امضای وب‌هوک و تطبیق نتیجه با سفارش ذخیره‌شده ارائه شده است.
 
 [راهنمای SDK راست و نمونه‌کد](sdk/rust/README.md) · [نمونهٔ Axum](frameworks/rust/README.md) · [crates.io](https://crates.io/crates/bitpal-client)
+
+## نصب SDK برای Go
+
+بستهٔ رسمی [BitPal Go در pkg.go.dev](https://pkg.go.dev/github.com/bitpalprogateway-lab/bitpal-sdk/sdk/go@v1.0.0) نسخهٔ **1.0.0** با مجوز MIT منتشر شده است. پیش‌نیاز: Go 1.22 یا بالاتر؛ بدون وابستگی خارجی اجرایی.
+
+~~~sh
+go get github.com/bitpalprogateway-lab/bitpal-sdk/sdk/go@v1.0.0
+~~~
+
+کلاینت سمت سرور سه روش ایجاد پرداخت و دو استعلام، اعتبارسنجی HMAC وب‌هوک و تطبیق دقیق سفارش و مبلغ را پوشش می‌دهد.
+
+[راهنمای SDK و نمونهٔ net/http](sdk/go/README.md) · [pkg.go.dev](https://pkg.go.dev/github.com/bitpalprogateway-lab/bitpal-sdk/sdk/go@v1.0.0)
 
 ## آزمون و امنیت
 
