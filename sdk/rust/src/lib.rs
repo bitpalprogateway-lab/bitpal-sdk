@@ -1,3 +1,8 @@
+//! Server-side SDK for the public BitPal merchant API.
+
+mod verify;
+pub use verify::{verify_bank_status, verify_tether_status, verify_webhook};
+
 use reqwest::{header::HeaderValue, redirect, Client as Http, Method};
 use serde::Serialize;
 use serde_json::Value;
