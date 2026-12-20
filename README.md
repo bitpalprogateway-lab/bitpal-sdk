@@ -49,4 +49,17 @@ composer require bitpalprogateway-lab/bitpal-php:^1.0
 
 [راهنمای Laravel، Symfony و Yii2](https://github.com/bitpalprogateway-lab/bitpal-php/blob/main/docs/frameworks.md) · [پرداخت و استعلام](https://github.com/bitpalprogateway-lab/bitpal-php/blob/main/docs/payments.md) · [راهنمای وب‌هوک PHP](https://github.com/bitpalprogateway-lab/bitpal-php/blob/main/docs/webhooks.md)
 
-**وضعیت سایر نمونه‌ها:** در npm، PyPI یا crates.io پکیجی ثبت نشده است. پیش از استفادهٔ عملی، اجرای نمونه‌ها را با Mock شروع کنید. برای پیگیری اتصال، [با پشتیبانی بیت‌پل تماس بگیرید](https://bitpal.pro/contact). رمز وب‌هوک، کلید، شماره کارت و متن پیامک را در Issue یا Log منتشر نکنید.
+## نصب SDK برای Node.js و TypeScript
+
+بستهٔ رسمی [@dehnavi/bitpal-sdk در npm](https://www.npmjs.com/package/@dehnavi/bitpal-sdk) منتشر شده است. پیش‌نیاز: Node.js 22 یا بالاتر. نسخهٔ فعلی 1.0.3 با مجوز MIT، برای استفاده در بک‌اند JavaScript و TypeScript در دسترس است.
+
+~~~sh
+npm install @dehnavi/bitpal-sdk
+~~~
+
+## وضعیت انتشار سایر SDKها
+
+- **Python (PyPI):** محیط انتشار آماده‌سازی شده؛ انتشار بسته در PyPI هنوز انجام نشده است. [راهنما و نمونه‌های Python](sdk/python/README.md)
+- **Rust (crates.io):** محیط انتشار آماده‌سازی شده؛ انتشار بسته در crates.io هنوز انجام نشده است. [راهنما و نمونه‌های Rust](sdk/rust/README.md)
+
+پیش از استفادهٔ عملی، اجرای نمونه‌ها را با Mock شروع کنید. برای پیگیری اتصال، [با پشتیبانی بیت‌پل تماس بگیرید](https://bitpal.pro/contact). رمز وب‌هوک، کلید، شماره کارت و متن پیامک را در Issue یا Log منتشر نکنید.

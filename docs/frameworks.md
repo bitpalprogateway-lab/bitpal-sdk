@@ -43,7 +43,7 @@ composer config repositories.bitpal vcs https://github.com/bitpalprogateway-lab/
 composer require bitpalprogateway-lab/bitpal-sdk:^0.1
 ~~~
 
-مسیر محلی بالا به شاخهٔ توسعه اشاره می‌کند؛ برای محیط عملیاتی فایل composer.lock پروژه را ثبت کنید تا همان نسخه نصب شود و ارتقا را جداگانه تست کنید. پکیج‌های npm، PyPI و crates.io در این مرحله منتشر نشده‌اند.
+مسیر محلی بالا به شاخهٔ توسعه اشاره می‌کند؛ برای محیط عملیاتی فایل composer.lock پروژه را ثبت کنید تا همان نسخه نصب شود و ارتقا را جداگانه تست کنید. SDK جاوااسکریپت و TypeScript از [npm](https://www.npmjs.com/package/@dehnavi/bitpal-sdk) با دستور `npm install @dehnavi/bitpal-sdk` قابل نصب است. انتشار بسته‌های Python در PyPI و Rust در crates.io هنوز انجام نشده است؛ نمونه‌ها فعلاً از مخزن قابل دریافت هستند.
 
 ### نمونهٔ استفاده
 
